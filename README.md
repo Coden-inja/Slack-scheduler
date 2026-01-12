@@ -1,4 +1,5 @@
 # Local AI Scheduler Bot 🤖📅
+Watch demo - [Video](https://www.linkedin.com/posts/yogesh-kumar-299298260_ai-automation-buildinpublic-activity-7413874005255872512-V6tP)
 
 A privacy-focused scheduling agent that runs 100% locally on your machine.
 
